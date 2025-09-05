@@ -1,7 +1,7 @@
-h1{background-color: aqua;border: 5px solid navy; }
-p{padding: 2px 1px 2px; background-color: lightgreen;border: 2px dashed darkgreen;margin: px 0px 10px ;}
+h1{padding: 10px 5px 10px; background-color: aqua;border: 5px solid navy; }
+p{padding: 10px 5px 10px; background-color: lightgreen;border: 2px dashed darkgreen;margin: px 0px 10px ;}
 div{padding: 10px 5px 10px; background-color: pink;margin: 20px;border: 10px double purple;margin-bottom: 5px;}
-ul{ padding: 5px 2px 5px;background-color: lightyellow; border: 2px dotted orange;}
+ul{ padding: 10px 5px 10px;background-color: lightyellow; border: 2px dotted orange;}
 #First{ padding: 5px 2.5px 5px;background-color: rgba(132, 141, 161, 80%);}
 #Second{padding: 5px 2.5px 5px; background-color: lightyellow;}
 #Third{padding: 5px 2.5px 5px; background-color: lightyellow; border: 5px solid blue;}
